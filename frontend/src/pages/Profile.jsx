@@ -65,7 +65,7 @@ export default function Profile() {
           <InputField label="Username" value={profile.username}
             onChange={(e) => setProfile({ ...profile, username: e.target.value })} />
           <InputField label="Phone" value={profile.phone}
-            onChange={(e) => setProfile({ ...profile, phone: e.target.value })} placeholder="+1 555 000 0000" />
+            onChange={(e) => setProfile({ ...profile, phone: e.target.value })} placeholder="+237 6XX XXX XXX" />
           <InputField label="Avatar URL" value={profile.avatar}
             onChange={(e) => setProfile({ ...profile, avatar: e.target.value })} placeholder="https://..." />
           <button className="w-full bg-primary text-white rounded-lg py-2.5 font-semibold hover:bg-primary-dark">

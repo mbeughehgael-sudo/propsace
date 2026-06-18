@@ -46,7 +46,7 @@ export default function PropertyDetail() {
               <h1 className="text-3xl font-bold mt-2">{property.title}</h1>
               <p className="text-gray-500 mt-1">{property.city}, {property.country}</p>
             </div>
-            <p className="text-3xl font-bold text-primary">${property.price.toLocaleString()}</p>
+            <p className="text-3xl font-bold text-primary">CFA {property.price.toLocaleString()}</p>
           </div>
           <p className="mt-4 text-gray-700 leading-relaxed">{property.description}</p>
           <p className="mt-4 text-sm text-gray-400">

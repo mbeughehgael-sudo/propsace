@@ -12,7 +12,7 @@ export default function PropertyCard({ property, onDelete, onEdit }) {
         </span>
         <h3 className="font-bold text-lg leading-tight mb-1">{property.title}</h3>
         <p className="text-gray-500 text-sm mb-2">{property.city}, {property.country}</p>
-        <p className="text-primary font-bold text-xl mt-auto">${property.price.toLocaleString()}</p>
+        <p className="text-primary font-bold text-xl mt-auto">CFA {property.price.toLocaleString()}</p>
         <div className="flex gap-2 mt-3">
           <Link
             to={`/properties/${property._id}`}
